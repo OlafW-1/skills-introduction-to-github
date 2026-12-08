@@ -1,1 +1,1 @@
-Cześć, to mój pierwszy plik na GitHubie!
+Hello world, hello GitHub
